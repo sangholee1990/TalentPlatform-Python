@@ -80,7 +80,7 @@ def convert_4326_to_int16_cog(src_float_tif, dst_cog_path):
         get_web_cog_profile(),
         in_memory=True,
         quiet=True,
-        overview_level=5,
+        overview_level=None,  # 자동 산정
         overview_resampling='bilinear',
         web_optimized=True
     )
@@ -144,7 +144,7 @@ def reproject_to_3857_cog(src_tif, dst_cog_path, resolution=5000):
         get_web_cog_profile(),
         in_memory=True,
         quiet=True,
-        overview_level=5,
+        overview_level=None,  # 자동 산정
         overview_resampling='bilinear',
         web_optimized=True
     )

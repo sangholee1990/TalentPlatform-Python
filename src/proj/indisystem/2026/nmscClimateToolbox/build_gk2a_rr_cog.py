@@ -243,7 +243,7 @@ def reproject_to_target_cog(
         get_web_cog_profile(),
         in_memory=True,
         quiet=True,
-        overview_level=5,
+        overview_level=None,  # None: 이미지 크기 및 타일 블록(256px)에 맞춰 피라미드 오버뷰 레벨 자동 산정
         overview_resampling=overview_resampling,
         web_optimized=True
     )
